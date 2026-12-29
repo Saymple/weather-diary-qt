@@ -1,0 +1,10 @@
+Погодный дневник — ЛР 18 (тема 21)
+
+1. Запуск: двойной щелчок по ярлыку «Погодный дневник — запуск» на рабочем столе. Откроется демо-профиль с 7 учебными наблюдениями.
+2. Qt Creator: Файл → Открыть файл или проект → C:\Users\ARTEM\WeatherDiary\CMakeLists.txt. Выбрать Desktop Qt 6.12.1 MinGW 64-bit → Configure Project → Ctrl+R.
+3. Для чистого профиля запусти dist\windows\WeatherDiary.exe без аргументов. Демо-данные отделены от обычной базы.
+4. Для защиты: docs\ЛР 18 — Погодный дневник.docx, docs\Презентация.pptx, docs\checklist.md, docs\test-results.md.
+5. Linux: архив dist\WeatherDiary-1.0-linux-x86_64.tar.gz. Распаковать на Linux: tar -xzf WeatherDiary-1.0-linux-x86_64.tar.gz, cd linux, ./run.sh --data-dir ./demo --demo.
+6. Git: новая история локальная, версия v1.0. Для публикации нужен новый репозиторий; старый сохранён, ничего не отправлено на EL.
+
+Важно: сетевая погода и кэш проверены на Windows и Linux; UDP — loopback. У полноценного Linux-рабочего стола и LeakSanitizer остались ограничения, описанные в чек-листе.
