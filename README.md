@@ -32,6 +32,12 @@ Qt распространяется динамически вместе с пл�
 ## Данные
 По умолчанию каталог QStandardPaths::AppDataLocation; путь можно открыть через «Вид → Открыть папку данных». Файлы: diary.sqlite, settings.ini, log.txt, cache/, archives/autosave.json. Для отдельных профилей используйте `--data-dir`. Сетевые запросы выполняются по кнопке. UDP включается вручную, заметки не передаются. Данные API: [Open-Meteo](https://open-meteo.com/).
 
+## Репозиторий и релиз
+
+https://github.com/Saymple/weather-diary-qt
+
+[Релиз v1.0](https://github.com/Saymple/weather-diary-qt/releases/tag/v1.0) — архивы Windows и Linux.
+
 ## Документация
 - [Руководство пользователя](docs/user-guide.md)
 - [Руководство разработчика](docs/developer-guide.md)

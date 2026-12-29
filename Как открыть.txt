@@ -5,6 +5,6 @@
 3. Для чистого профиля запусти dist\windows\WeatherDiary.exe без аргументов. Демо-данные отделены от обычной базы.
 4. Для защиты: docs\ЛР 18 — Погодный дневник.docx, docs\Презентация.pptx, docs\checklist.md, docs\test-results.md.
 5. Linux: архив dist\WeatherDiary-1.0-linux-x86_64.tar.gz. Распаковать на Linux: tar -xzf WeatherDiary-1.0-linux-x86_64.tar.gz, cd linux, ./run.sh --data-dir ./demo --demo.
-6. Git: новая история локальная, версия v1.0. Для публикации нужен новый репозиторий; старый сохранён, ничего не отправлено на EL.
+6. Git: https://github.com/Saymple/weather-diary-qt — версия v1.0. Старый репозиторий сохранён, на EL ничего не отправлено.
 
 Важно: сетевая погода и кэш проверены на Windows и Linux; UDP — loopback. У полноценного Linux-рабочего стола и LeakSanitizer остались ограничения, описанные в чек-листе.

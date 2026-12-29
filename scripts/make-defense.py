@@ -88,7 +88,7 @@ for title,desc in [
  p=d.add_paragraph();p.add_run(title+': ').bold=True;p.add_run(desc)
 d.add_heading('9. Репозиторий и документация',1)
 d.add_paragraph('Локальный проект WeatherDiary, версия v1.0. README.md, .gitignore, CHANGELOG.md, docs/user-guide.md, docs/developer-guide.md, docs/checklist.md, docs/test-results.md. Отдельная презентация состоит из шести слайдов.')
-d.add_paragraph('Новая версия создана при переделке 29 декабря 2026 г. Ранее выпущенное приложение и его история не изменяются; история нового проекта не имитирует даты семестра. Публикация нового GitHub-репозитория и ссылка после согласования.')
+d.add_paragraph('Новая версия создана при переделке 29 декабря 2026 г. Ранее выпущенное приложение и его история не изменяются; история нового проекта не имитирует даты семестра. Публичный GitHub-репозиторий: https://github.com/Saymple/weather-diary-qt. Релиз v1.0: https://github.com/Saymple/weather-diary-qt/releases/tag/v1.0.')
 d.add_heading('10. Вывод',1)
 d.add_paragraph('Реализован погодный дневник с единым интерфейсом, локальным хранением наблюдений, погодным API, графиком и средствами обмена. Проект собирается на Windows и Linux. Для окончательной защиты следует продемонстрировать работу в полноценной графической среде Linux и при возможности проверить UDP между двумя устройствами.')
 d.add_heading('Источники',2)
