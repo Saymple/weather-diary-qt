@@ -1,0 +1,5 @@
+<RCC><qresource prefix="/">
+ <file>icons/weather.svg</file><file>icons/add.svg</file><file>icons/save.svg</file><file>icons/search.svg</file>
+ <file>styles/light.qss</file><file>styles/dark.qss</file>
+ <file>translations/README.txt</file><file>images/README.txt</file>
+</qresource></RCC>
