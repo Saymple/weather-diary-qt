@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#6b879b"/></marker></defs>
+<rect width="1160" height="650" rx="14" fill="#f3f8fc"/>
+<g font-family="Arial, sans-serif" fill="#17394e">
+<text x="46" y="46" font-size="27" font-weight="bold">Архитектура «Погодного дневника»</text>
+<text x="46" y="77" font-size="18" fill="#526a7c">Интерфейс связан с данными через модели и сервисы</text>
+<g fill="#ffffff" stroke="#c4d9e7" stroke-width="2">
+<rect x="420" y="106" width="320" height="76" rx="10" fill="#dbeef8" stroke="#78b3d2"/>
+<rect x="50" y="229" width="245" height="84" rx="9"/>
+<rect x="318" y="229" width="245" height="84" rx="9"/>
+<rect x="586" y="229" width="245" height="84" rx="9"/>
+<rect x="854" y="229" width="255" height="84" rx="9"/>
+<rect x="50" y="408" width="245" height="84" rx="9"/>
+<rect x="318" y="408" width="245" height="84" rx="9"/>
+<rect x="586" y="408" width="245" height="84" rx="9"/>
+<rect x="854" y="408" width="255" height="84" rx="9"/>
+<rect x="300" y="552" width="560" height="63" rx="9" fill="#e1f3eb" stroke="#84ba9b"/>
+</g>
+<g stroke="#6b879b" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+<path d="M580 182V205H172V229"/><path d="M580 182V205H440V229"/><path d="M580 182V205H708V229"/><path d="M580 182V205H981V229"/>
+<path d="M172 313V408"/><path d="M440 313V408"/><path d="M708 313V408"/><path d="M981 313V408"/>
+<path d="M172 492V535H580V552"/>
+</g>
+<g font-weight="bold" font-size="21" text-anchor="middle">
+<text x="580" y="137">MainWindow / EntryDialog</text>
+<text x="172" y="258">WeatherModel</text><text x="440" y="258">DiaryIO</text>
+<text x="708" y="258">WeatherClient</text><text x="981" y="258">UdpSync</text>
+<text x="172" y="438">DiaryRepository</text><text x="440" y="438">ImportWorker</text>
+<text x="708" y="438">Open-Meteo</text><text x="981" y="438">UDP-сокет</text>
+<text x="580" y="580">SQLite: таблица entries</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#526a7c">
+<text x="580" y="162">GUI, сигналы, слоты, настройки</text>
+<text x="172" y="284">QSqlTableModel / фильтр</text><text x="440" y="284">JSON / XML / QSaveFile</text>
+<text x="708" y="284">HTTP + JSON-кэш</text><text x="981" y="284">QUdpSocket / discovery</text>
+<text x="172" y="464">SQL с параметрами</text><text x="440" y="464">QThread / прогресс</text>
+<text x="708" y="464">Внешнее REST API</text><text x="981" y="464">Передача наблюдения</text>
+<text x="580" y="602" font-size="14">ID, дата, город, температура, влажность, ветер, погода, заметка, источник</text>
+</g></g></svg>
