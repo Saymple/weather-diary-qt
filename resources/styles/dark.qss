@@ -1,0 +1,14 @@
+QMainWindow,QDialog {background:#142431;color:#eaf3f8;}
+QLabel#pageTitle {font-size:25px;font-weight:700;color:#eaf3f8;}
+QLabel#weatherValue {font-size:15px;font-weight:600;color:#eaf3f8;}
+QLabel#muted {color:#a7c0d0;}
+QGroupBox {background:#1c3041;border:1px solid #36576d;border-radius:8px;margin-top:10px;padding:7px;font-weight:600;}
+QGroupBox::title {subcontrol-origin:margin;left:12px;padding:0 6px;background:#142431;color:#c2e6f9;}
+QPushButton,QToolButton,QComboBox,QLineEdit,QDateEdit,QSpinBox,QDoubleSpinBox {min-height:30px;border:1px solid #456479;border-radius:5px;padding:2px 8px;background:#223d51;color:#eef6fa;}
+QPushButton:hover,QToolButton:hover {background:#315c78;}
+QPushButton:disabled {color:#91a5b2;background:#283b48;}
+QPushButton#primary {background:#237ca7;color:#fff;font-weight:600;}
+QTableView {background:#1c3041;alternate-background-color:#213d50;border:1px solid #36576d;gridline-color:#36576d;selection-background-color:#17618a;selection-color:white;}
+QHeaderView::section {background:#28485c;color:#e4f2f8;padding:7px;border:0;border-bottom:1px solid #456479;}
+QToolBar {spacing:5px;padding:4px;background:#21394a;border-bottom:1px solid #36576d;}
+QLabel#toast {color:#d2f8df;background:#205b40;padding:7px;border-radius:4px;}
